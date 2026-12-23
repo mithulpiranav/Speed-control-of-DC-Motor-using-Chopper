@@ -27,9 +27,24 @@ Another way is to open is through START icon of MATLAB Start ⇒ Simulink ⇒ Li
 7.	Save the file. 
 8.	Analyze and record your inference.
 
+CIRCUIT DIAGRAM
+
+<img width="1920" height="1140" alt="{25A168F4-3828-4B6B-AABD-DCC405BFAB51}" src="https://github.com/user-attachments/assets/e9b4c986-dd67-4d4c-8c36-3722b167f800" />
+
+<img width="964" height="769" alt="{6FEDA292-CF7E-424F-A373-DA70F1E61BB3}" src="https://github.com/user-attachments/assets/44aed50f-65d5-413b-ba64-61a39174985e" />
+<img width="956" height="511" alt="{D50C7158-9C64-4303-998E-8CF4B9CFB80C}" src="https://github.com/user-attachments/assets/70d223ce-ea77-4e38-8c33-5933247f01cc" />
+
 ## Observation
 
-<img width="886" height="420" alt="image" src="https://github.com/user-attachments/assets/7f6095ad-aaef-403a-8f89-784ecea36287" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/63c7b9b9-e660-4b97-8755-642623910a79" />
+
+
+GRAPH
+
+<img width="1051" height="402" alt="image" src="https://github.com/user-attachments/assets/23bd92be-d80d-4613-a1c1-45af7cf8c839" />
+
 
 
 ## Result
+The experiment is completed successfully.
+
